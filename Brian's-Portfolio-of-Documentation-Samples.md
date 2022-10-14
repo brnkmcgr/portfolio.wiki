@@ -11,3 +11,5 @@ Here is my practice documentation using markdown formatting.\
 ---
 
 ![ORANGE BIRD](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+![BRIAN McGUIRE HEADSHOT](https://github.com/brnkmcgr/portfolio/blob/main/brian-mcguire.jpg)
